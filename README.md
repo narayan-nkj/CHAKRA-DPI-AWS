@@ -86,8 +86,8 @@ CHAKRA-DPI includes an optional, production-ready AWS cloud integration layer:
 ### 4.2 Local Setup
 ```bash
 # 1. Clone repository and navigate to root
-git clone https://github.com/narayan-nkj/CHAKRA-DPI.git
-cd CHAKRA-DPI
+git clone https://github.com/narayan-nkj/CHAKRA-DPI-AWS.git
+cd CHAKRA-DPI-AWS
 
 # 2. Set up virtual environment and install dependencies
 make setup

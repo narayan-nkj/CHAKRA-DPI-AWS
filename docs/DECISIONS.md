@@ -480,7 +480,15 @@ Note: entries that cite docs/EXECUTION_GUIDE.md refer to an internal 30-day plan
 
 ---
 
-## 3. ADR Template for Future Additions
+## 3. Repository Guard Rules (CHAKRA-DPI-AWS)
+
+- **Target Repository Boundary:** This repository is `narayan-nkj/CHAKRA-DPI-AWS` (Campus to Cloud Hackathon - Techfest, IIT Bombay (AWS)). It must NEVER interact with or push to `narayan-nkj/CHAKRA-DPI`.
+- **Pre-command Verification:** Print `git remote -v` and `pwd` before every `git push`, `git tag`, or `gh` command; abort immediately if remote does not end with `CHAKRA-DPI-AWS.git`.
+- **No Force Pushes:** Never force-push to `main`.
+
+---
+
+## 4. ADR Template for Future Additions
 
 ```markdown
 ### ADR-XXX: [Title]

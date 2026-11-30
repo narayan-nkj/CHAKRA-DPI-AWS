@@ -2,7 +2,7 @@
 
 **Submission Context:** Campus to Cloud Hackathon - Techfest, IIT Bombay (AWS)  
 **Theme:** Disaster Management & Community Safety (Community Cyber Safety)  
-**Repository URL:** `https://github.com/narayan-nkj/CHAKRA-DPI`  
+**Repository URL:** `https://github.com/narayan-nkj/CHAKRA-DPI-AWS`  
 **Date of Audit:** 2026-11-24  
 
 ---
